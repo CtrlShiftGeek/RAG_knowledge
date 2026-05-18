@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+*.pyc
+__pycache__/
+venv/
+.venv/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+.next/
+out/
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# FAISS Index
+faiss_index/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+credentials.json
